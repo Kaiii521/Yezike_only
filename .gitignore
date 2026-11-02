@@ -1,0 +1,36 @@
+# Local secrets and private material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Java / C build products
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+build/
+target/
+cmake-build-*/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
